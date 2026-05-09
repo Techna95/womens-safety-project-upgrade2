@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>JavaScript &amp; jQuery - Chapter 6: Events - Keypress</title>
+    <link rel="stylesheet" href="lodgecomplaint1.css"/>
+  </head>
+  
+  <body>
+    
+    <div id="page">
+     <div id="navigation">
+      <ul >
+				<li><a href="../TestLiveSlides/LiveSlides1.html">Home</a></li>
+				<li><a href="../TestLodgeComplaint.html/lodgecomplaint1.html">Lodge complaint</a></li>
+				<li><a href="../Testlocationtracking/locationtracking1.html">Live Tracker</a></li>
+				<li><a href="#">About</a></li>
+			</ul>
+     </div>
+       <form method="post" action="http://www.example.org/register" id="complaintForm">
+
+        <h2>My profile</h2>
+        <label for="username">Create a username: </label>
+        <input type="text" id="username" /><div id="feedback"></div>
+
+        <label for="password">Create a password: </label>
+        <input type="password" id="password" />
+  	    
+        <label for="complain">Lodge your complain within 180 words </label>
+        <textarea id="message" maxlength="180"></textarea>
+        <input type="submit" value="Lodge Complaint" />
+
+        <div id="charactersLeft">180 characters</div>
+        <div id="lastKey"></div>
+      </form>
+    </div>
+    <script src="lodgecomplaint1.js"></script>
+  </body>
+</html>
